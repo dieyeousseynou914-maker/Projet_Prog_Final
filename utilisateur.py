@@ -1,6 +1,3 @@
-CHAMPS = ["prenom", "nom", "age", "courriel"]
-
-
 def _courriel_valide(courriel):
     if courriel.strip() == "" or " " in courriel:
         return False
